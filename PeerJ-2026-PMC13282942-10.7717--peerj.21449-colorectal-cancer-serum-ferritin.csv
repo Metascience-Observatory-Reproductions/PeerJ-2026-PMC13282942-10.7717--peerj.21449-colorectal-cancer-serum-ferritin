@@ -1,0 +1,420 @@
+Patient No.,Age,Sex,Family history,Smoking,Drinking,Dietary habits,Symptoms,History of treatment,Serum ferritin,CA19-9,CEA,Stage
+P0001,69,Male,1,No,No,Unclear,No,Radiotherapy,46.9473344212717,32.5287650919062,3.86316255828684,Advanced stage
+P0002,32,Male,Unclear,Unclear,Yes,Unclear,Yes,Surgery,138.205516806279,9.50842355269767,2.59486897997677,Advanced stage
+P0003,89,Female,Yes,No,Yes,Balanced,Unclear,Radiotherapy,152.715721237495,32.1787382097402,3.42303398408841,Advanced stage
+P0004,78,Male,No,No,No,Vegetarian diet,Yes,No,142.744967286941,23.2661048032157,3.89451489236418,Advanced stage
+P0005,38,Female,No,Yes,Occasionally,High fat,Yes,Chemotherapy,139.372233506953,21.4197213287776,3.88562865854033,Early stage
+P0006,41,Male,No,Occasionally,Occasionally,Omnivorous,Unclear,No,189.736073395736,18.7304854791463,4.00630490508234,Early stage
+P0007,20,Male,0,Unclear,No,Balanced,No,Chemotherapy,172.495542008777,24.3948166861124,5.43645352287038,Advanced stage
+P0008,39,Male,No,Occasionally,No,Vegetarian diet,Unclear,No,135.748164165877,21.7741917854509,4.04424116181678,Early stage
+P0009,70,Female,No,Occasionally,Yes,Omnivorous,Yes,Surgery,191.485995640164,28.6198112920991,3.20701203765122,Early stage
+P0010,19,Male,Yes,Yes,No,High fat,Yes,Chemotherapy,170.755483230681,22.6853658919722,4.65690460194603,Early stage
+P0011,47,Male,0,Occasionally,Occasionally,High fat,Yes,Chemotherapy,188.450174159364,22.9018105687713,4.92736458670957,Advanced stage
+P0012,55,Female,0,Occasionally,No,Balanced,Yes,Radiotherapy,182.037009467326,19.8183267267169,2.02687062183561,Advanced stage
+P0013,19.2,Male,1,Unclear,No,Balanced,Yes,Unclear,130.985174617727,21.6583262576736,4.21688008381983,Early stage
+P0014,81,Male,Unclear,No,No,Vegetarian diet,Unclear,Unclear,140.393663593106,23.8468106133523,4.34140729077308,Early stage
+P0015,77,Female,0,Unclear,Yes,Omnivorous,Yes,No,186.155276179314,11.7389896440603,3.14292379596801,Early stage
+P0016,38,Male,0,Unclear,No,Unclear,No,Surgery,181.362959290171,13.9108874673657,5.15084817597394,Early stage
+P0017,50,Female,Yes,Occasionally,Unclear,Omnivorous,Unclear,Surgery,159.268444211255,26.4595845641363,3.31993329556097,Early stage
+P0018,75,Male,No,Occasionally,Unclear,High fat,Unclear,Radiotherapy,164.106458415807,23.0251926287676,3.65069174416585,Early stage
+P0019,39,Female,0,Unclear,Unclear,High fat,Unclear,No,204.718271352595,20.8960999818839,3.29231381085936,Early stage
+P0020,66,Male,0,Unclear,Occasionally,Vegetarian diet,Yes,Surgery,139.295001390746,22.1106035983924,3.51869485709776,Advanced stage
+P0021,76,Female,Unclear,Occasionally,Occasionally,Unclear,Yes,Radiotherapy,179.148408340951,24.08549023217,2.18446989572576,Advanced stage
+P0022,59,Male,Yes,No,No,Vegetarian diet,Unclear,Chemotherapy,152.923257164814,18.7614419181438,1.77193894088685,Early stage
+P0023,77,Male,Unclear,No,Unclear,High fat,Yes,Surgery,152.381157887047,17.3301716475861,5.41340607586997,Advanced stage
+P0024,32,Female,0,Unclear,Yes,High fat,No,No,198.457189819552,23.1750715305861,2.48364638201801,Early stage
+P0025,79,Male,0,No,Unclear,Omnivorous,No,Chemotherapy,188.889572214581,16.1297633343098,2.31032918065243,Early stage
+P0026,79,Male,Yes,Unclear,Unclear,Unclear,Yes,Surgery,188.472837260022,24.4495165342868,0.915931863675542,Advanced stage
+P0027,64,Female,1,Yes,Occasionally,Omnivorous,Unclear,No,205.691758250402,24.6906886475807,2.7332459027726,Advanced stage
+P0028,79,Female,1,Occasionally,Occasionally,Omnivorous,Yes,Chemotherapy,160.735134457147,28.1749338239539,1.912292247911,Advanced stage
+P0029,68,Female,0,Unclear,Yes,Vegetarian diet,Yes,No,183.868353995324,24.8355848944783,5.47041819216364,Early stage
+P0030,72,Female,0,Unclear,Occasionally,Omnivorous,Yes,Chemotherapy,149.140663519229,23.5361784058833,4.71178050721116,Early stage
+P0031,81,Female,Unclear,Unclear,Yes,Balanced,Unclear,No,171.345822337096,27.8961459036731,2.67421958578673,Advanced stage
+P0032,20,Male,Unclear,No,Occasionally,Balanced,No,Unclear,155.444993097131,31.9928466667755,6.20292296641317,Early stage
+P0033,68,Female,Unclear,Unclear,Unclear,Omnivorous,Yes,Surgery,163.394858774745,28.0862203901088,4.67811858438991,Advanced stage
+P0034,24,Male,No,Yes,Unclear,Unclear,Unclear,Radiotherapy,180.830495890292,10.9547546120101,3.11020233978965,Advanced stage
+P0035,38,Male,0,No,Yes,Omnivorous,Unclear,Chemotherapy,131.362276086829,14.3225381995858,0.500713142151712,Early stage
+P0036,56,Female,No,Occasionally,Yes,High fat,No,Chemotherapy,233.233554648991,18.2510885338259,6.24913108710889,Early stage
+P0037,35,Male,1,Yes,Occasionally,High fat,Unclear,Surgery,124.78939164751,22.156546301265,3.91631730053497,Advanced stage
+P0038,21,Male,0,Unclear,Occasionally,Unclear,Unclear,Unclear,117.503398552429,25.1059541228147,1.52552150365173,Early stage
+P0039,77,Female,0,Yes,Yes,Vegetarian diet,Unclear,Radiotherapy,200.533880572502,17.6455371210792,4.72708451841157,Early stage
+P0040,31,Male,Yes,Unclear,Yes,Balanced,No,No,187.708194288703,23.1206005868625,6.42770288760713,Advanced stage
+P0041,26,Male,0,Yes,Unclear,Balanced,Yes,Chemotherapy,181.844193596825,17.4677024058801,5.16112738221262,Early stage
+P0042,70,Female,1,No,Unclear,Vegetarian diet,No,Radiotherapy,181.99209282425,18.3308931820483,4.17669094406283,Early stage
+P0043,19,Male,0,Unclear,Yes,Omnivorous,Yes,No,,13.5600334189107,4.21370520999834,Early stage
+P0044,77,Female,No,No,Unclear,Unclear,Unclear,Chemotherapy,128.596096997996,16.4606005233346,4.52409867053637,Early stage
+P0045,88.2,Female,0,Yes,No,Omnivorous,Unclear,Chemotherapy,162.65315953678,13.889892366302,4.41071430774412,Advanced stage
+P0046,61,Female,No,Unclear,Occasionally,Vegetarian diet,Yes,Unclear,136.299340097076,16.144760482136,8.18579872069033,Early stage
+P0047,25,Female,Unclear,Occasionally,Unclear,Unclear,No,Unclear,194.129190669621,28.321850779647,3.62504132474225,Advanced stage
+P0048,,Female,Unclear,Occasionally,No,Balanced,No,Unclear,,16.3036066670083,3.42488824652057,Early stage
+P0049,52,Male,Yes,Unclear,Yes,Balanced,No,No,131.107598112262,37.7942923890243,2.59524249335999,Advanced stage
+P0050,,Female,0,Yes,Unclear,Omnivorous,Yes,Surgery,148.751495542145,24.9599074052853,3.16318990775987,Advanced stage
+P0051,67,Female,Unclear,Occasionally,Yes,High fat,Unclear,Radiotherapy,174.452600899647,23.1090167421692,1.46845182296554,Advanced stage
+P0052,21,Male,Unclear,Unclear,Occasionally,Vegetarian diet,Unclear,Chemotherapy,140.269640651861,16.8498533189127,3.3819924478463,Early stage
+P0053,,Female,Yes,Occasionally,Yes,Vegetarian diet,Unclear,No,131.222286155175,26.2018592764539,5.85481339339437,Early stage
+P0054,23,Female,Yes,Unclear,No,Omnivorous,Yes,Chemotherapy,168.529052402217,18.5461730425734,2.17569281934108,Advanced stage
+P0055,71,Male,0,Yes,Yes,Vegetarian diet,Unclear,No,168.573829988805,22.7320588878722,3.71587298138417,Early stage
+P0056,21,Female,No,Yes,No,Balanced,Unclear,Chemotherapy,142.256988862011,37.3605072296128,5.17040274361352,Early stage
+P0057,71,Female,0,No,Unclear,Omnivorous,No,Surgery,143.513659303359,21.4236406016521,4.60197992720278,Early stage
+P0058,80.1,Female,No,Occasionally,Unclear,Balanced,Unclear,Surgery,168.121747807517,28.895639957714,1.61539927565219,Early stage
+P0059,35,Male,Yes,No,No,Unclear,No,Radiotherapy,109.317048047594,17.7809414492447,2.31244623611559,Early stage
+P0060,61,Male,1,Yes,Occasionally,Unclear,Yes,Surgery,110.738767896821,21.7900690570182,4.62892542558586,Advanced stage
+P0061,51,Male,0,Unclear,Occasionally,High fat,No,Surgery,134.854452256165,32.6248038138131,2.32101512775403,Advanced stage
+P0062,79,Female,1,Yes,Occasionally,Vegetarian diet,Unclear,Radiotherapy,152.529349690085,,3.23044022000357,Early stage
+P0063,31,Female,No,Yes,Unclear,Unclear,Unclear,Unclear,170.88176479593,32.8746913479816,4.16006251882946,Early stage
+P0064,65,Female,0,Unclear,Unclear,Vegetarian diet,No,Surgery,63.1457733845515,26.2465116127328,2.33798665416364,Early stage
+P0065,32,Male,1,No,Occasionally,Balanced,Unclear,Surgery,190.018086812071,18.6251993446344,3.62645060737515,Early stage
+P0066,89,Female,1,Occasionally,Yes,Omnivorous,No,Unclear,154.40215145128,25.7944464343331,1.89916940609815,Early stage
+P0067,79,Female,0,Yes,Occasionally,Unclear,Unclear,No,159.334432723406,27.8353266977604,2.77835882725854,Advanced stage
+P0068,57,Female,1,Yes,Yes,Omnivorous,No,Unclear,124.911472237677,,3.88373832097104,Early stage
+P0069,70,Male,0,Occasionally,Occasionally,Unclear,No,Radiotherapy,159.352040240266,12.5786516806573,1.588407519762,Advanced stage
+P0070,41,Male,1,Yes,Yes,Vegetarian diet,Yes,No,149.896947637795,17.6371769450508,4.02856968555248,Early stage
+P0071,43,Male,Yes,Occasionally,Unclear,Unclear,No,Chemotherapy,171.295149611833,20.514888186691,3.47643464128798,Early stage
+P0072,77.4,Male,0,Occasionally,Occasionally,Unclear,No,Unclear,131.046916975669,21.5533994253997,4.16298794530058,Early stage
+P0073,58,Male,Yes,Occasionally,Occasionally,Balanced,Yes,Surgery,178.177127998441,25.7240325853041,3.76869696087759,Advanced stage
+P0074,46,Male,Unclear,Unclear,No,High fat,Unclear,No,213.64586195509,23.0662060055995,5.13696851596861,Early stage
+P0075,32,Male,Yes,No,Occasionally,Balanced,No,Unclear,156.19339480401,13.9879338477394,3.65026940317749,Early stage
+P0076,62,Female,1,No,Yes,Omnivorous,Yes,No,174.059910273463,24.2811871060358,2.9847133506497,Advanced stage
+P0077,82,Female,No,Unclear,No,Vegetarian diet,Yes,Radiotherapy,184.155039709889,25.6635144717029,3.64675700363874,Early stage
+P0078,88,Female,Yes,No,Occasionally,Vegetarian diet,No,Unclear,145.957283483996,25.3587426875862,,Early stage
+P0079,26,Male,Yes,No,Occasionally,Unclear,Unclear,Chemotherapy,167.843236863365,28.4846843533277,3.55863208439085,Early stage
+P0080,18,Male,Yes,No,Unclear,Vegetarian diet,Yes,Radiotherapy,160.440734027363,27.0035329272934,3.54871002944466,Early stage
+P0081,25,Female,No,Yes,No,High fat,No,Chemotherapy,30.3239443393497,24.7550804753706,2.65760997463189,Early stage
+P0082,80,Male,No,Unclear,Yes,High fat,Yes,Unclear,,21.5790057312481,2.70451889893886,Early stage
+P0083,28,Male,Yes,No,Occasionally,Unclear,Unclear,Radiotherapy,160.857856099063,12.0342343989041,1.81687367384037,Advanced stage
+P0084,25,Female,Unclear,Unclear,Unclear,Unclear,No,Unclear,177.429940193591,24.5777093147955,5.59949209182433,Early stage
+P0085,52,Female,No,No,Occasionally,Omnivorous,No,No,210.790026272827,48.6122800543144,2.00736411753046,Early stage
+P0086,52,Male,No,No,No,Unclear,Unclear,No,193.574478912982,23.6294730231722,2.66851376264491,Early stage
+P0087,50,Female,No,Unclear,Yes,Balanced,Unclear,Surgery,235.361386012904,14.3395085450781,2.63791128131696,Early stage
+P0088,22,Male,0,Occasionally,Unclear,Balanced,Yes,No,133.142835298918,15.5136607575504,4.57390925233333,Advanced stage
+P0089,58,Male,Yes,Unclear,Occasionally,Balanced,No,Surgery,190.531222285224,28.3189171199974,3.14606038604957,Advanced stage
+P0090,45,Female,Unclear,Occasionally,Yes,High fat,Yes,No,166.416970200842,21.7626690768601,4.99729048720848,Early stage
+P0091,24,Male,No,Yes,Occasionally,Vegetarian diet,No,Surgery,236.643102662619,26.0890041842358,2.69181125090736,Advanced stage
+P0092,89,Male,0,Unclear,Occasionally,Omnivorous,Yes,No,131.70956001257,22.1699102567828,3.83479299466856,Early stage
+P0093,29,Male,1,Occasionally,No,Unclear,No,Surgery,130.609735523673,22.1785368369745,2.49758353608829,Early stage
+P0094,51,Male,1,No,No,Omnivorous,Unclear,Surgery,139.021257409459,27.629702835856,6.07417895332807,Early stage
+P0095,50,Female,No,Yes,Occasionally,High fat,Yes,Unclear,85.6636496491568,18.9037316306958,2.07488189716458,Early stage
+P0096,65,Male,Unclear,Unclear,Unclear,Unclear,No,No,141.598574241173,22.5767246616459,3.87178485227243,Advanced stage
+P0097,40,Female,Unclear,Occasionally,No,Unclear,No,Surgery,133.430356845621,19.2263482677697,4.26053225711852,Advanced stage
+P0098,79,Male,Yes,Occasionally,No,High fat,Yes,Surgery,165.263782526667,19.3930226354061,3.9965589169418,Advanced stage
+P0099,54,Male,No,Unclear,No,Vegetarian diet,Unclear,Chemotherapy,171.961459152201,20.1449672591882,3.27765480934675,Early stage
+P0100,61,Female,1,Occasionally,No,Unclear,Unclear,Unclear,225.665979372556,23.3328026298023,3.34421516031989,Early stage
+P0101,52,Male,Yes,Unclear,Yes,Vegetarian diet,Yes,Surgery,193.264834336512,19.1275082700191,3.55257376637493,Early stage
+P0102,82,Female,Unclear,Occasionally,Occasionally,High fat,Yes,Surgery,139.808372051816,29.5345367534411,3.32359759804581,Early stage
+P0103,64,Female,Yes,No,Yes,Omnivorous,No,Unclear,128.555486502807,16.632356186683,4.65665494015389,Advanced stage
+P0104,20,Female,1,Unclear,Yes,Unclear,No,Surgery,177.217171002728,20.8787701350318,6.15262760190962,Early stage
+P0105,18,Female,Unclear,Unclear,Occasionally,Vegetarian diet,Unclear,Surgery,113.791837754277,19.361613650355,2.8310098579906,Advanced stage
+P0106,22,Male,0,Yes,No,Unclear,Unclear,Radiotherapy,224.101056804902,30.6818673061224,1.85623642450511,Early stage
+P0107,31,Female,0,No,Unclear,Vegetarian diet,Unclear,Unclear,201.280404225245,23.1793286590695,3.39406154197849,Early stage
+P0108,44,Female,No,Unclear,No,Unclear,Yes,Unclear,143.578852176335,28.1910672368118,6.59565120518518,Early stage
+P0109,26,Female,Yes,Occasionally,No,Unclear,Yes,Chemotherapy,268.36327660148,13.0866377617782,2.53559051843632,Early stage
+P0110,32,Male,Unclear,Occasionally,No,Unclear,Yes,Radiotherapy,207.385533095789,23.6023015952156,,Advanced stage
+P0111,,Female,No,Occasionally,No,Omnivorous,Unclear,Unclear,155.991105416158,27.3377847737406,5.51324097689173,Early stage
+P0112,68,Male,Yes,Yes,Unclear,Unclear,Unclear,Surgery,505.327777583529,22.4937039356525,2.83569410995041,Advanced stage
+P0113,80,Female,1,Unclear,Yes,Vegetarian diet,Unclear,Surgery,104.195031942197,28.3928822503921,4.18277969502233,Early stage
+P0114,69,Female,Unclear,Occasionally,Unclear,Omnivorous,Unclear,Surgery,139.021874196618,18.8962692993978,5.45407594775425,Advanced stage
+P0115,21.7,Male,Yes,Yes,Occasionally,Balanced,Yes,Unclear,160.183529490136,30.4560846411135,3.04504671081501,Early stage
+P0116,40,Female,Unclear,Yes,No,Vegetarian diet,No,Unclear,161.644320781766,35.7933887417155,3.25570356787717,Early stage
+P0117,32,Female,Yes,Unclear,Unclear,Vegetarian diet,Yes,Unclear,144.247708498227,19.822968637362,2.80198290326163,Early stage
+P0118,60,Male,1,Occasionally,Occasionally,Balanced,No,No,181.799747632163,19.3269848715954,6.32984646106299,Early stage
+P0119,46,Male,Unclear,No,Unclear,Omnivorous,No,Chemotherapy,122.633284971609,30.7203068627062,2.72086694592079,Advanced stage
+P0120,53,Male,0,Occasionally,No,Unclear,Yes,No,155.016718024255,73.7696979938408,2.03127167988529,Early stage
+P0121,30,Female,1,No,No,Vegetarian diet,Yes,Surgery,164.210347109917,18.8628398370804,3.54090016191107,Advanced stage
+P0122,49,Female,Yes,No,Occasionally,Balanced,Yes,Surgery,178.005359192056,19.4788790974249,2.57603212272963,Early stage
+P0123,88,Male,Unclear,Occasionally,Unclear,Unclear,Unclear,Surgery,184.906520733111,20.309292346837,3.7805430941489,Early stage
+P0124,76,Male,1,No,No,Omnivorous,Yes,Chemotherapy,120.637526785675,13.9332969337943,1.63292522455565,Early stage
+P0125,45,Male,Yes,Yes,Occasionally,Vegetarian diet,Unclear,Radiotherapy,106.306004024253,16.4880883210948,3.89705627865735,Early stage
+P0126,83.7,Female,0,Yes,Unclear,Unclear,No,Surgery,204.718688766448,15.9751553994876,4.50023475393071,Early stage
+P0127,59,Male,0,Occasionally,Unclear,Unclear,Yes,Unclear,171.630990419286,17.3932146093752,1.10751722891425,Advanced stage
+P0128,62,Male,Yes,Unclear,Occasionally,High fat,Unclear,Surgery,133.802971220521,21.7918906756793,3.94886788381709,Early stage
+P0129,79,Male,0,Yes,Unclear,Balanced,Unclear,Surgery,,23.4052883952191,4.97320279096795,Early stage
+P0130,74,Male,1,Occasionally,Unclear,Unclear,Unclear,Surgery,164.04861220025,31.3030029568845,2.04843077757055,Advanced stage
+P0131,23,Female,0,No,No,Omnivorous,Yes,Unclear,201.275401442234,16.0098757555673,5.50708686420524,Advanced stage
+P0132,45,Male,No,Yes,No,High fat,No,Surgery,162.363146849354,27.9059343908595,4.00282281123926,Early stage
+P0133,45,Female,0,Occasionally,No,Unclear,Yes,Radiotherapy,232.12617737087,20.7160669346469,2.65398577308991,Early stage
+P0134,61,Female,No,Occasionally,Occasionally,Unclear,Unclear,No,221.436929485512,21.7032177420854,3.43307710681075,Early stage
+P0135,47,Female,Unclear,Unclear,Yes,Omnivorous,No,Chemotherapy,151.286254803232,26.0489169529996,4.16999229502607,Advanced stage
+P0136,79,Female,1,No,Unclear,High fat,No,No,194.004983283403,15.2636678706262,3.59120646969489,Advanced stage
+P0137,79,Female,Unclear,No,Occasionally,High fat,No,No,182.58815823548,24.2944584771043,4.14650719093564,Early stage
+P0138,18,Female,Unclear,No,Yes,Balanced,No,Unclear,436.506007428045,22.9987132492783,2.39519168830476,Early stage
+P0139,44,Female,0,Occasionally,Yes,Unclear,Unclear,Surgery,126.227678879696,24.9547075840489,3.70323298884329,Advanced stage
+P0140,79,Female,0,Occasionally,Occasionally,Balanced,Unclear,Unclear,184.011801099945,23.7350118634469,1.80354260371402,Early stage
+P0141,20.6,Male,0,No,Yes,High fat,No,Surgery,,36.7318008394654,3.36652872638156,Advanced stage
+P0142,87,Male,Unclear,Occasionally,No,Balanced,No,Radiotherapy,98.444117975191,18.1735600944921,2.41531083024225,Early stage
+P0143,89,Female,1,Unclear,Occasionally,Omnivorous,No,Chemotherapy,118.585952056698,18.8140182699891,2.61736406889228,Advanced stage
+P0144,44,Male,1,Occasionally,Unclear,Vegetarian diet,No,Surgery,88.6268737783965,18.2611568414514,4.98331181025253,Advanced stage
+P0145,26,Female,No,Occasionally,No,Omnivorous,Unclear,No,150.570760794441,18.6671372850385,4.80957214471312,Early stage
+P0146,79,Female,Yes,Yes,Unclear,High fat,No,Surgery,455.30296664839,18.1756772361609,4.23096574508861,Advanced stage
+P0147,54,Female,1,Unclear,Yes,Omnivorous,No,Chemotherapy,212.582496823361,29.1340991866453,2.18922468239291,Early stage
+P0148,68,Male,0,Yes,No,High fat,Yes,No,162.593317314692,30.5230254879391,3.12030986036624,Early stage
+P0149,61,Male,No,No,Unclear,Omnivorous,Unclear,Surgery,217.001544094995,18.5755222375031,4.95571723997502,Advanced stage
+P0150,41,Male,0,No,Occasionally,Unclear,No,Surgery,111.696448962479,17.0058665613746,3.67006029636789,Early stage
+P0151,76,Female,Unclear,Unclear,Yes,Unclear,No,Unclear,100.38161462257,24.8284933383184,6.28319544797803,Advanced stage
+P0152,49,Male,Unclear,Occasionally,Unclear,Omnivorous,Yes,Radiotherapy,158.055830538618,18.6866617343142,3.97198140727325,Early stage
+P0153,69,Male,0,Yes,Yes,Balanced,No,Chemotherapy,173.442290712876,25.7975909065331,3.73045893978804,Advanced stage
+P0154,79,Female,1,Unclear,Unclear,High fat,No,Chemotherapy,158.855683816707,23.2175381251078,7.63521808642463,Advanced stage
+P0155,75,Female,Yes,Yes,Occasionally,Unclear,No,Chemotherapy,,12.9055353100166,3.66024908573874,Early stage
+P0156,69,Female,0,Occasionally,No,High fat,Yes,No,156.880798617052,31.2850312079804,3.31703619634335,Early stage
+P0157,29,Female,1,Yes,Unclear,Unclear,Unclear,Radiotherapy,114.34356748233,85.0085355277584,4.34973041202631,Early stage
+P0158,56,Female,No,Unclear,Yes,Vegetarian diet,Yes,Surgery,183.438539209051,18.3232678570937,4.6480427801535,Advanced stage
+P0159,19,Female,0,Occasionally,Occasionally,Omnivorous,Unclear,No,172.83093861339,19.6737906403841,2.55681264739046,Advanced stage
+P0160,20,Female,No,Occasionally,No,Unclear,Yes,Chemotherapy,127.104207478543,23.7151923443494,1.90252045573067,Advanced stage
+P0161,73,Male,1,Unclear,Yes,Omnivorous,Yes,No,142.014657893216,24.0067407399222,2.60409506133589,Advanced stage
+P0162,76,Female,1,Occasionally,Occasionally,Vegetarian diet,No,Surgery,122.927526733887,25.951265636037,4.10958959229505,Advanced stage
+P0163,19,Female,1,Yes,Yes,High fat,Unclear,No,157.806231595439,34.0612272325981,2.17596007259135,Advanced stage
+P0164,19,Male,1,No,Occasionally,Omnivorous,Unclear,Unclear,193.429981217543,20.9383166350357,0.91653128845702,Early stage
+P0165,71,Female,Unclear,Unclear,No,Unclear,Unclear,Unclear,125.499588378256,17.2102165327693,3.96629432543716,Early stage
+P0166,18,Male,1,Yes,No,Vegetarian diet,Unclear,No,494.534709585945,13.7240846319128,6.49159942091935,Advanced stage
+P0167,36,Male,Unclear,Occasionally,Yes,Unclear,No,Chemotherapy,141.440983356965,17.6144197603485,3.49271490615213,Early stage
+P0168,19,Male,Yes,No,Occasionally,Vegetarian diet,No,Surgery,132.249450870818,21.8012381627572,4.50618892934197,Early stage
+P0169,70,Male,Unclear,Yes,Unclear,Vegetarian diet,Yes,Chemotherapy,156.25393740159,32.7673471811067,3.59819523025708,Early stage
+P0170,61,Female,No,Unclear,No,Unclear,Yes,Surgery,123.766518715322,18.894332205783,3.38133241617063,Early stage
+P0171,49,Female,Yes,Occasionally,Unclear,Omnivorous,No,Unclear,140.622274312849,23.3427277098334,4.60289177958532,Early stage
+P0172,87,Female,No,Unclear,Unclear,High fat,Yes,Surgery,118.07427375939,21.9014626235635,3.15167054697362,Advanced stage
+P0173,,Female,0,Yes,Yes,High fat,No,Surgery,228.765379652074,29.1303596406885,3.82087077688628,Advanced stage
+P0174,85,Female,0,No,Yes,Vegetarian diet,Unclear,Chemotherapy,161.234224319011,37.1615945552417,3.88603736743522,Early stage
+P0175,72,Female,Unclear,Yes,Yes,Unclear,Yes,Unclear,135.50960722026,18.8147873624781,2.69829145562834,Early stage
+P0176,73,Female,No,Yes,Occasionally,Vegetarian diet,No,Surgery,167.489296875698,19.0633633448907,4.69045081944383,Early stage
+P0177,,Male,0,Occasionally,No,High fat,Unclear,Unclear,156.068518260821,28.2649652624144,3.29004829196551,Advanced stage
+P0178,55,Female,0,Unclear,No,Vegetarian diet,Unclear,Radiotherapy,152.266064016337,26.0913489377579,2.59310580860859,Advanced stage
+P0179,41,Female,0,Yes,Unclear,Vegetarian diet,Unclear,Unclear,181.49583450152,33.0802439544162,4.14381181228448,Advanced stage
+P0180,86,Male,Yes,Yes,Yes,High fat,No,Radiotherapy,186.512769851656,25.5035691119558,2.42183842185075,Advanced stage
+P0181,87,Female,Yes,No,Occasionally,Omnivorous,No,Surgery,141.432459833631,19.8442474552776,3.53381738884295,Advanced stage
+P0182,28,Male,1,No,No,Vegetarian diet,No,Radiotherapy,139.846361577436,25.5439289841539,3.48905720402696,Early stage
+P0183,33,Female,No,Unclear,Occasionally,Omnivorous,Unclear,Surgery,150.373190599692,28.6522214834974,4.80307467899789,Advanced stage
+P0184,,Male,0,Unclear,Yes,Vegetarian diet,Unclear,Radiotherapy,79.4327592342545,26.9228930871842,4.06963787945594,Early stage
+P0185,87,Female,No,Occasionally,Yes,Unclear,Unclear,Chemotherapy,,25.0436441866438,3.46996764950583,Advanced stage
+P0186,20,Female,1,Unclear,No,Vegetarian diet,No,Surgery,207.840599360558,28.4000481375349,4.48131955904034,Early stage
+P0187,37,Female,Unclear,No,Unclear,Vegetarian diet,No,No,217.573869972545,29.015773542674,5.16824905882078,Advanced stage
+P0188,76,Female,1,Unclear,Unclear,Balanced,Yes,No,151.283738615527,30.2929539462252,4.16937236762223,Advanced stage
+P0189,53,Male,0,Yes,Yes,Unclear,Unclear,Radiotherapy,180.179493706952,25.8922593255379,9.30799232826524,Advanced stage
+P0190,36,Female,Unclear,Unclear,Yes,Unclear,No,No,170.893755409024,20.9972915180989,1.92579652117981,Early stage
+P0191,84,Male,Unclear,Unclear,Unclear,Omnivorous,Yes,Unclear,,22.8802821185999,2.22186360430955,Early stage
+P0192,36,Male,1,Occasionally,Yes,Omnivorous,Yes,Radiotherapy,199.18512190021,29.2390537990501,3.1337303547744,Advanced stage
+P0193,37,Male,0,Yes,No,Vegetarian diet,Unclear,Radiotherapy,155.522884298173,17.0983859740766,2.76858535740886,Advanced stage
+P0194,88,Male,Unclear,Occasionally,No,High fat,Unclear,Unclear,126.556084578985,24.2120398532374,3.27563443641746,Advanced stage
+P0195,,Male,1,No,Occasionally,Vegetarian diet,No,Unclear,103.774378790985,19.6399671260358,3.56797990987653,Advanced stage
+P0196,50,Female,1,Unclear,Unclear,Balanced,Yes,No,167.121227255353,22.1724689376089,4.13563130522808,Advanced stage
+P0197,57,Female,0,Unclear,Yes,Vegetarian diet,Unclear,No,133.527723915049,29.6707111756438,9.40313919054027,Early stage
+P0198,56,Male,1,No,Occasionally,Balanced,Unclear,Surgery,110.221120164081,23.1465944081194,4.08380197259144,Advanced stage
+P0199,18,Male,1,Occasionally,No,Vegetarian diet,Yes,Unclear,137.369949051512,22.2786192889369,3.57736929777214,Advanced stage
+P0200,28,Female,1,Yes,Unclear,Omnivorous,Unclear,Surgery,122.145819873496,13.8408631541205,1.12944012037535,Advanced stage
+P0201,74,Male,No,Occasionally,No,Vegetarian diet,Yes,Radiotherapy,219.04995722754,26.4775213961633,2.37279752741749,Advanced stage
+P0202,67,Male,Yes,Occasionally,Yes,Omnivorous,Yes,No,190.857391493231,25.8729050868465,3.32709493313406,Early stage
+P0203,40,Female,No,Yes,Occasionally,High fat,Unclear,Surgery,159.720957553918,77.4244287869761,2.04836630859067,Advanced stage
+P0204,48,Female,1,Unclear,Yes,High fat,Yes,No,543.503881928117,20.153330590282,4.21991447599545,Advanced stage
+P0205,59,Male,Yes,Occasionally,Yes,Unclear,Yes,No,162.707890767667,23.3149019659836,5.33690099881244,Early stage
+P0206,24,Female,Unclear,No,Unclear,Vegetarian diet,No,Surgery,129.855052953511,23.4963021022645,4.96251422203678,Advanced stage
+P0207,33,Male,No,Yes,Unclear,Unclear,Yes,Unclear,213.309342704438,31.4647196785808,3.24386855488375,Advanced stage
+P0208,77,Male,No,Unclear,Yes,Vegetarian diet,Unclear,Radiotherapy,178.861851528963,21.4282268056783,5.28887136421994,Early stage
+P0209,19,Female,No,Yes,Unclear,High fat,Yes,Radiotherapy,123.696384598574,23.674129154622,3.67840094864253,Early stage
+P0210,18,Male,0,No,Occasionally,Balanced,Yes,Chemotherapy,153.338146267074,25.6473790582992,3.09549683465835,Advanced stage
+P0211,65,Male,1,Yes,Occasionally,Unclear,Unclear,Unclear,129.353361131533,23.1196547389381,2.76391680375087,Advanced stage
+P0212,29,Female,Unclear,Yes,Yes,Unclear,Yes,Surgery,111.602009416248,19.3213983126968,3.13703637621425,Advanced stage
+P0213,86,Male,Unclear,Occasionally,Occasionally,High fat,Yes,Surgery,192.416214163607,23.1645399573898,3.03418781775052,Advanced stage
+P0214,54,Female,Unclear,No,Yes,High fat,Yes,Surgery,226.829582416455,28.4417904991586,3.70449946685058,Early stage
+P0215,49,Male,1,No,Occasionally,Balanced,Unclear,Surgery,111.05013491633,15.8409082035336,3.69268877725984,Early stage
+P0216,26,Female,Yes,No,No,Unclear,No,Radiotherapy,179.70392328417,22.7978180448813,3.5036552241841,Early stage
+P0217,36.3,Female,No,Yes,Yes,High fat,No,Chemotherapy,137.227510080736,,4.02432580369562,Early stage
+P0218,65,Male,1,No,Occasionally,High fat,Yes,Chemotherapy,142.950611568236,29.1702797735491,4.92877552974361,Early stage
+P0219,20,Female,No,No,No,Balanced,Unclear,Radiotherapy,139.26621265164,12.8608785712974,4.63946496252959,Advanced stage
+P0220,37,Male,1,No,Yes,Balanced,Unclear,No,304.124410334257,18.6464689163705,1.71812243786012,Early stage
+P0221,41,Male,No,Occasionally,Occasionally,Omnivorous,Unclear,Surgery,161.698256978069,24.2632712503871,0.435294638117654,Early stage
+P0222,71,Male,1,No,Occasionally,Vegetarian diet,Unclear,Chemotherapy,130.916745925614,31.393144175406,4.62118389348713,Advanced stage
+P0223,50,Female,Yes,Yes,No,Omnivorous,No,Unclear,169.465988902294,21.6054984335621,1.8597455619015,Early stage
+P0224,41,Male,Unclear,Occasionally,Unclear,Balanced,Unclear,No,158.24166616928,18.6688028398408,3.23028151772878,Early stage
+P0225,89,Male,No,No,Unclear,High fat,No,Surgery,151.636818359676,33.2869424166435,2.09586436872877,Advanced stage
+P0226,53,Female,1,No,No,Balanced,Yes,Unclear,38.3601470952965,13.3119165975025,1.33762347490398,Advanced stage
+P0227,55,Male,Yes,Occasionally,No,Unclear,Yes,Chemotherapy,139.813003430108,8.80716426027951,4.14975527384575,Advanced stage
+P0228,42,Female,Yes,No,Yes,High fat,Unclear,Surgery,186.438692903902,24.64008670032,4.41098619236318,Advanced stage
+P0229,35,Male,Unclear,Yes,Unclear,Omnivorous,Unclear,No,177.532101566853,18.9876746538843,2.80818751912794,Advanced stage
+P0230,83,Male,1,Yes,Yes,Omnivorous,No,Surgery,125.785566432051,15.8726030972157,0.390749249426108,Advanced stage
+P0231,71,Female,No,No,Occasionally,Omnivorous,Yes,No,163.476630690023,26.2501386837961,2.84450666209702,Advanced stage
+P0232,52,Male,0,Yes,No,High fat,Yes,Surgery,186.298549318013,23.4628042826272,3.97016480648306,Early stage
+P0233,78,Male,Yes,Occasionally,Yes,Vegetarian diet,Unclear,Surgery,101.570815160752,18.6155282155796,1.72530611747105,Early stage
+P0234,58,Female,Yes,No,No,Vegetarian diet,Unclear,Chemotherapy,50.461741283795,14.3181736079746,3.72003190373499,Early stage
+P0235,50,Female,Unclear,Occasionally,Yes,Vegetarian diet,No,Chemotherapy,136.808168436895,27.2347439696809,3.4816281809924,Early stage
+P0236,85,Male,1,Yes,Occasionally,Balanced,Unclear,No,179.970953400761,25.901207067752,4.19514979952131,Early stage
+P0237,50,Male,0,No,Occasionally,Balanced,No,Surgery,133.285929521012,21.4049448173237,3.64349644209698,Early stage
+P0238,31,Male,0,Occasionally,Unclear,Unclear,Yes,Radiotherapy,96.8291264767418,33.079821976286,2.33231727094213,Early stage
+P0239,38,Male,0,Yes,Unclear,High fat,Unclear,Unclear,103.036014674089,15.5794914020431,4.93588580199739,Advanced stage
+P0240,65,Female,1,No,Occasionally,Unclear,Unclear,Unclear,161.682973133148,12.8468489744516,3.30976451236764,Advanced stage
+P0241,37,Male,No,Unclear,Yes,Balanced,Unclear,Chemotherapy,169.090287560252,17.8485515807125,3.46723455258808,Advanced stage
+P0242,25,Male,Yes,Yes,No,High fat,No,Surgery,128.348918121346,21.726483901867,2.38007844911216,Early stage
+P0243,24,Male,1,Yes,Occasionally,Omnivorous,Yes,Surgery,182.350736057208,23.4600366959362,2.96806129857019,Advanced stage
+P0244,84,Female,0,Unclear,Occasionally,High fat,Yes,Surgery,101.846797820586,20.552583652862,2.43823674316772,Early stage
+P0245,34,Male,Yes,Unclear,Yes,Balanced,Yes,Unclear,157.687207047344,,3.29246472809189,Early stage
+P0246,50,Male,Yes,Occasionally,Occasionally,Omnivorous,Unclear,Radiotherapy,117.614433008314,14.4907634548573,5.55405017617081,Early stage
+P0247,65,Female,0,Yes,Occasionally,Omnivorous,Yes,Chemotherapy,137.185736226924,30.6625876244396,1.85371862848237,Advanced stage
+P0248,76,Male,0,Unclear,Yes,High fat,Yes,Surgery,161.658953496075,21.5070929296446,1.56372632254791,Early stage
+P0249,39,Female,Yes,No,Occasionally,Vegetarian diet,Yes,Radiotherapy,129.885532215062,28.7037749895288,5.26540439299233,Advanced stage
+P0250,47,Male,Unclear,Yes,Unclear,Balanced,Unclear,Chemotherapy,146.540555951956,24.0563520782662,3.24881158741776,Early stage
+P0251,55,Female,Yes,Occasionally,Unclear,Balanced,Unclear,Surgery,195.220248322505,24.7405193149227,2.6971127136081,Early stage
+P0252,68,Male,No,Unclear,Unclear,Vegetarian diet,No,Radiotherapy,139.80878456669,25.4186036813932,4.74788562487529,Early stage
+P0253,71,Male,No,Yes,Unclear,Unclear,No,Chemotherapy,189.24922392228,24.6862513601039,2.77326135231576,Early stage
+P0254,25,Male,Unclear,Yes,Occasionally,Unclear,No,Unclear,246.751912362922,25.8563365592053,5.69121165625632,Advanced stage
+P0255,44,Female,1,Unclear,No,Balanced,No,Radiotherapy,178.543146227035,29.9749151807946,4.31351104560712,Early stage
+P0256,44,Male,Yes,Unclear,Unclear,Vegetarian diet,Yes,Surgery,210.454901723026,23.1791270182088,2.91450631022516,Early stage
+P0257,38,Male,No,Unclear,Unclear,Vegetarian diet,No,No,73.4924424955449,26.2540225455311,6.08876985591861,Advanced stage
+P0258,47,Male,Yes,Yes,Occasionally,Omnivorous,No,No,132.108666058533,21.4615858342766,2.77314209239599,Early stage
+P0259,45,Male,Unclear,Unclear,Occasionally,Unclear,No,Surgery,180.197524451319,30.6407032926968,4.39051444641117,Early stage
+P0260,81,Female,0,Unclear,Yes,Unclear,Unclear,Radiotherapy,152.893411488495,17.9416461876444,3.85915109648779,Early stage
+P0261,86,Male,Unclear,Yes,Unclear,Omnivorous,Yes,Surgery,172.990105567996,32.8056425974649,5.06208954727856,Early stage
+P0262,78,Female,Unclear,Yes,Yes,High fat,Unclear,No,138.860518464946,21.7590522961339,5.37381343607222,Early stage
+P0263,65,Female,Unclear,Occasionally,Unclear,Unclear,Yes,No,163.030642561552,13.4153493872917,3.53840497887892,Early stage
+P0264,36,Female,No,No,No,Omnivorous,No,Radiotherapy,154.551296761277,22.7686264894647,2.59589855558458,Advanced stage
+P0265,21,Male,Unclear,Yes,Occasionally,Vegetarian diet,Unclear,No,200.872372158093,17.9136900551507,4.05196657152694,Early stage
+P0266,52,Male,0,No,Occasionally,High fat,Yes,Unclear,168.904729515542,27.0438612939323,2.68674155629747,Advanced stage
+P0267,81,Male,0,Occasionally,Yes,Balanced,Unclear,Surgery,171.816093172632,18.0842561241857,5.91606469703195,Early stage
+P0268,66,Female,0,Occasionally,Yes,Vegetarian diet,Unclear,Unclear,145.584306185714,19.3228994007113,3.66384239729928,Advanced stage
+P0269,34,Male,1,Unclear,Occasionally,High fat,Yes,Unclear,142.933782157463,10.6627556143268,3.06161413842547,Advanced stage
+P0270,61,Male,Unclear,Occasionally,Occasionally,Omnivorous,Yes,Radiotherapy,144.860463426313,19.2861620845055,3.72161636703789,Early stage
+P0271,47,Female,0,Unclear,Occasionally,Vegetarian diet,No,Surgery,173.80582498324,7.45672404022626,1.88344845256436,Early stage
+P0272,63,Female,1,Unclear,Unclear,High fat,No,Radiotherapy,145.265543171291,12.4965830590857,2.33406315378722,Advanced stage
+P0273,23,Female,Unclear,Yes,Unclear,Balanced,No,No,170.142119991374,26.5624879368658,4.94049668953331,Early stage
+P0274,54,Male,Unclear,Yes,No,Vegetarian diet,Unclear,Chemotherapy,599.727976196591,26.714800951905,2.71172686523433,Advanced stage
+P0275,41,Male,Yes,No,Unclear,Vegetarian diet,No,Radiotherapy,190.489364620109,24.5527453707098,2.24370682078167,Early stage
+P0276,63,Male,Unclear,Unclear,Occasionally,Unclear,Yes,Radiotherapy,148.589176374126,16.1981431412247,4.14398330303274,Early stage
+P0277,70,Male,Yes,Unclear,Unclear,High fat,Unclear,Chemotherapy,202.042487275738,21.7137318631481,4.9228449855956,Early stage
+P0278,77,Male,No,No,Yes,High fat,Yes,No,145.717361944246,21.9783847654566,4.36274397279808,Early stage
+P0279,80,Female,No,Unclear,Occasionally,Unclear,Unclear,Surgery,88.6656412687751,15.0498118648447,4.69525722296698,Advanced stage
+P0280,49.8,Female,1,Occasionally,Unclear,Omnivorous,Yes,Surgery,124.716979117891,31.0203898106029,2.59184589371665,Advanced stage
+P0281,50,Male,Yes,Unclear,Occasionally,Omnivorous,Yes,Chemotherapy,94.5222827640951,27.264173743454,1.79382719990979,Advanced stage
+P0282,84,Male,No,Unclear,Yes,Unclear,No,Surgery,147.697028058554,20.674214957022,5.30160038234658,Advanced stage
+P0283,35,Female,No,Unclear,Yes,Vegetarian diet,No,No,160.644643271634,22.1613150339672,3.11278419338944,Advanced stage
+P0284,42,Female,No,Yes,Unclear,Balanced,Unclear,Radiotherapy,218.675305929635,23.2502968476853,3.19900038025394,Early stage
+P0285,71,Female,Unclear,Occasionally,Occasionally,Omnivorous,No,Radiotherapy,171.442458081746,9.74959078945426,5.09383297021887,Advanced stage
+P0286,75,Female,Yes,Unclear,No,Balanced,Unclear,No,152.33148149169,20.5169357048764,4.16747601128079,Early stage
+P0287,84,Female,No,Occasionally,Yes,High fat,Yes,Surgery,189.029195341422,17.9080945120132,4.04706532649793,Advanced stage
+P0288,63,Female,Yes,Occasionally,No,High fat,Unclear,Surgery,82.610264184724,15.9902799406305,6.0980028138813,Early stage
+P0289,41,Male,0,Occasionally,Unclear,Omnivorous,Yes,Unclear,168.2465095338,20.3133982426843,2.72777812354383,Advanced stage
+P0290,49,Female,0,No,Yes,Vegetarian diet,Yes,No,186.980281786044,32.7861191610971,4.61340815369748,Early stage
+P0291,64,Male,Unclear,Unclear,No,High fat,Yes,No,108.249481397706,25.8450571676021,3.5684157498765,Advanced stage
+P0292,40,Female,0,Yes,Yes,Balanced,Unclear,Unclear,200.031391512242,18.5729260613032,3.82231073463591,Early stage
+P0293,83,Female,1,Yes,No,Vegetarian diet,Unclear,No,171.847374262304,25.435496688137,5.33416211169504,Early stage
+P0294,44,Male,Yes,Yes,Occasionally,Omnivorous,No,No,145.464923013472,30.396132619516,4.10940290754755,Early stage
+P0295,19,Female,No,Yes,Occasionally,High fat,No,Unclear,182.14736531372,27.5478020974766,4.14595529485956,Early stage
+P0296,34,Male,1,Unclear,Unclear,Omnivorous,Yes,No,239.474250023154,22.357782219521,4.78700880477176,Early stage
+P0297,50,Female,1,Yes,Yes,Vegetarian diet,Yes,No,166.365318927047,18.1183793337666,3.06205672454854,Early stage
+P0298,26,Male,0,Occasionally,No,Vegetarian diet,Unclear,Radiotherapy,168.687720520512,26.1893398816815,2.49294839919319,Early stage
+P0299,60,Female,Yes,No,Unclear,Vegetarian diet,No,Surgery,143.922368516091,24.3609123125305,2.24622896717476,Early stage
+P0300,65,Female,No,Yes,Occasionally,Unclear,Unclear,Surgery,130.255447068732,27.3711593201664,1.1403720927488,Advanced stage
+P0301,56,Female,1,Occasionally,Occasionally,Unclear,Unclear,Surgery,189.061753579049,25.8110308100918,5.96744855592839,Advanced stage
+P0302,59,Female,Unclear,Yes,Unclear,Balanced,Unclear,Radiotherapy,130.03706609319,28.297316291916,2.17614996113398,Early stage
+P0303,43.4,Male,No,Unclear,Yes,Vegetarian diet,Yes,Chemotherapy,162.504818302679,18.7885887306366,3.23449565169707,Advanced stage
+P0304,67,Male,0,Occasionally,No,Vegetarian diet,Yes,Surgery,143.281989363221,29.904364393806,3.16782404013329,Early stage
+P0305,42,Female,Yes,Unclear,Occasionally,High fat,No,Chemotherapy,176.764293901124,23.1855976281544,3.86888803737092,Early stage
+P0306,41,Female,Unclear,Yes,Unclear,Balanced,Yes,Radiotherapy,171.678173685043,34.4515652357516,4.47888465504716,Early stage
+P0307,30,Male,No,Occasionally,Occasionally,Balanced,Yes,Surgery,196.313898049027,17.8648730914626,4.53256818603169,Advanced stage
+P0308,77,Female,No,Occasionally,Occasionally,Omnivorous,Unclear,Chemotherapy,142.149426040084,32.4157828189915,2.80030707371727,Early stage
+P0309,24,Female,1,Occasionally,No,Vegetarian diet,Yes,Radiotherapy,150.554377264732,23.1874647007759,3.29945394345631,Early stage
+P0310,,Male,No,Yes,Yes,High fat,Unclear,No,125.743269947619,18.0914919783133,3.83909594058596,Advanced stage
+P0311,53,Male,Yes,No,Yes,Omnivorous,No,Surgery,144.449735897336,19.0966849956741,3.20157064857974,Early stage
+P0312,62,Male,Yes,No,No,Unclear,Yes,Unclear,173.20551725657,20.0779161508341,5.42881469122399,Advanced stage
+P0313,37,Male,No,Unclear,Unclear,Vegetarian diet,No,No,186.494601582587,24.5449956784115,4.0891699419659,Early stage
+P0314,82,Male,1,No,Unclear,Balanced,Yes,Surgery,127.724213653783,25.137012928213,4.38185334325978,Early stage
+P0315,25,Female,Unclear,Yes,Yes,Vegetarian diet,Unclear,Surgery,190.436207203698,18.5577999763685,4.29545752240089,Early stage
+P0316,33,Male,Unclear,Occasionally,Occasionally,Vegetarian diet,Yes,Surgery,207.447325058173,21.8538724464341,4.90816862898239,Advanced stage
+P0317,31,Male,1,Occasionally,Occasionally,Unclear,Unclear,Surgery,174.47022161283,34.8536221516712,3.71722587044445,Early stage
+P0318,32,Male,0,Yes,Unclear,High fat,No,Surgery,225.687853439532,32.3652590206043,1.94380166245298,Early stage
+P0319,83,Male,Yes,Occasionally,No,High fat,Unclear,Chemotherapy,132.917378031375,24.6179420180442,3.97962554210317,Advanced stage
+P0320,49,Female,0,No,Occasionally,High fat,Unclear,Surgery,116.4370853841,22.2280208690092,2.7183717274498,Early stage
+P0321,80,Male,1,Unclear,Unclear,Omnivorous,No,Chemotherapy,97.7447912883503,47.211158324135,2.86565998190029,Advanced stage
+P0322,68,Male,0,Yes,No,High fat,No,Surgery,212.361550902121,25.6811078363825,,Early stage
+P0323,42,Male,1,Occasionally,Yes,Omnivorous,Unclear,Surgery,182.902797972392,15.8632446088096,4.98593968572036,Advanced stage
+P0324,75,Female,Unclear,Yes,No,Unclear,Yes,Unclear,158.054536518134,20.4557407754599,3.52552589208327,Advanced stage
+P0325,80,Male,Unclear,No,Yes,Vegetarian diet,Unclear,No,169.798901921194,11.9884955567345,3.87059961511876,Early stage
+P0326,79,Male,0,Occasionally,Unclear,Omnivorous,Unclear,Surgery,120.607883344557,24.3953387356317,5.54265793356229,Advanced stage
+P0327,39,Female,0,Occasionally,No,Unclear,Yes,Radiotherapy,245.601319286589,25.8831756382164,3.78890381538628,Early stage
+P0328,75,Male,Yes,Occasionally,Unclear,Omnivorous,Unclear,No,164.522741369133,19.1008812262038,6.62201973701647,Early stage
+P0329,75,Female,Unclear,Occasionally,Yes,Unclear,Unclear,Surgery,163.828817811171,31.4439205797402,4.17861157475785,Advanced stage
+P0330,66,Female,Yes,Yes,Occasionally,High fat,No,Unclear,185.401831836454,14.645406021986,1.38708468901302,Early stage
+P0331,69,Male,0,No,Occasionally,High fat,Yes,Unclear,176.835323110785,13.2137507187411,4.40400994532544,Early stage
+P0332,59,Male,1,No,Yes,Unclear,Yes,Radiotherapy,167.83594084977,23.3467109113598,3.95739006185933,Advanced stage
+P0333,87,Female,Unclear,Unclear,Occasionally,Balanced,No,Chemotherapy,132.333394059414,68.7049422649247,5.0477033048993,Early stage
+P0334,32,Male,1,Yes,Occasionally,Unclear,Yes,Surgery,176.50139249976,32.1035661487472,4.30781762152395,Early stage
+P0335,71,Female,Yes,No,No,Omnivorous,Yes,No,225.870857376626,19.2466944227864,3.33385281921947,Advanced stage
+P0336,77,Male,Yes,Yes,No,Unclear,No,Chemotherapy,,28.4720850005878,2.03084211645276,Advanced stage
+P0337,25,Female,No,Yes,Occasionally,Vegetarian diet,Unclear,Chemotherapy,215.761531932379,21.7689491829958,3.24917209125677,Advanced stage
+P0338,70,Male,Unclear,No,No,Balanced,Unclear,Surgery,142.107451324909,20.9642362003551,2.47937545494884,Advanced stage
+P0339,77,Male,Unclear,Unclear,Yes,Unclear,Unclear,No,125.36383129095,27.30195962492,2.80337186023433,Early stage
+P0340,22,Male,Yes,Unclear,No,Balanced,No,Surgery,155.597457796512,25.9139372704805,4.20629408530473,Early stage
+P0341,85,Male,1,Unclear,No,Balanced,No,Radiotherapy,,12.5416470580945,5.50388540522169,Early stage
+P0342,23,Male,Unclear,Occasionally,No,Unclear,Yes,Radiotherapy,198.296703146483,30.8592420983554,3.97360583578758,Early stage
+P0343,64,Male,Yes,No,Unclear,Unclear,Unclear,Unclear,100.763737959981,30.2805481248847,2.06494032555778,Advanced stage
+P0344,72,Female,No,Occasionally,Yes,High fat,No,Surgery,213.534261181122,18.2466237909428,4.03352320186417,Advanced stage
+P0345,57,Male,0,Occasionally,Occasionally,Unclear,No,Unclear,154.469723549735,24.3748212006244,4.93595778397478,Early stage
+P0346,69,Female,Unclear,Occasionally,Occasionally,Unclear,No,Chemotherapy,145.05916255184,24.9641811176964,2.76826051481674,Advanced stage
+P0347,33.9,Male,0,Yes,Unclear,High fat,Yes,Unclear,124.576346865894,23.5640425949434,3.3391793999925,Early stage
+P0348,30,Female,1,Yes,No,High fat,No,Surgery,102.080016484698,18.6981690769275,3.51762583367504,Early stage
+P0349,47,Female,No,No,Yes,Vegetarian diet,Unclear,Unclear,188.810970438667,17.9702597923717,2.55812202430131,Early stage
+P0350,36,Female,Unclear,No,Yes,Unclear,No,No,162.566128851594,21.8466755740513,4.27793652061263,Early stage
+P0351,34,Female,0,Yes,Occasionally,Omnivorous,No,Radiotherapy,114.851368509063,29.0363741155562,3.35486222167066,Early stage
+P0352,80,Female,0,Yes,Unclear,Balanced,Yes,Surgery,114.672242977773,25.2616009275666,4.00343893268843,Early stage
+P0353,36,Male,Yes,Occasionally,Unclear,High fat,Unclear,Radiotherapy,148.247535524845,19.7763140074834,2.43500938663748,Early stage
+P0354,75,Female,0,Unclear,Unclear,Unclear,Unclear,Radiotherapy,218.415753385129,26.6301922638901,2.97505003961191,Advanced stage
+P0355,72,Male,1,Unclear,Unclear,Omnivorous,Unclear,Radiotherapy,150.914302702274,4.90874427621955,4.36685762939332,Early stage
+P0356,79,Male,0,Unclear,Yes,Balanced,No,Surgery,107.389996640866,,3.05260021748988,Early stage
+P0357,40,Male,1,Unclear,No,Unclear,Yes,Surgery,151.398992756992,11.5617173273314,5.57235662148009,Early stage
+P0358,26,Female,1,Unclear,Occasionally,Omnivorous,Unclear,Chemotherapy,150.454675058831,19.8253543515812,3.02043657726248,Early stage
+P0359,29,Female,Yes,Occasionally,Yes,Balanced,No,Surgery,65.608967497045,37.3654646554706,3.76962167090226,Advanced stage
+P0360,18,Male,No,No,Unclear,Omnivorous,Yes,Chemotherapy,158.099679671877,14.2319111456746,4.61910899824771,Advanced stage
+P0361,75,Female,1,Yes,Unclear,High fat,Unclear,Surgery,151.917291442696,28.9649607242711,1.79796112048036,Early stage
+P0362,18,Female,0,Occasionally,Occasionally,Unclear,Yes,Surgery,184.36722276847,19.1937927921287,1.38702942562307,Early stage
+P0363,51,Female,0,Unclear,No,Omnivorous,Yes,Radiotherapy,224.713463323087,24.0790232903843,1.66921242251589,Advanced stage
+P0364,65,Female,1,Yes,No,Omnivorous,No,Chemotherapy,199.429776034172,21.7184765267249,5.01510092411262,Early stage
+P0365,18,Female,0,Occasionally,No,Unclear,Yes,Unclear,150.588895830581,24.8622449633387,2.83777022492906,Early stage
+P0366,33,Female,Unclear,Unclear,Unclear,Balanced,No,Chemotherapy,121.271593194042,22.4609313463615,6.5698391428019,Early stage
+P0367,78,Male,Yes,Occasionally,Yes,Unclear,Unclear,Chemotherapy,250.067593113745,14.3020466548686,2.82290288161113,Early stage
+P0368,81,Male,0,Yes,Yes,Omnivorous,Unclear,Surgery,162.072645190507,27.9776009166828,3.72146156383644,Early stage
+P0369,80,Male,Yes,No,No,Vegetarian diet,Yes,Chemotherapy,160.487525216953,19.0374605010321,5.35053194308145,Advanced stage
+P0370,86,Male,1,Unclear,Occasionally,Balanced,Unclear,Surgery,159.15562195115,12.6605086080415,,Early stage
+P0371,39,Female,1,Yes,No,Omnivorous,No,Unclear,166.932966626875,19.4313090342045,5.97380429196368,Advanced stage
+P0372,84,Male,1,Yes,No,Vegetarian diet,No,Surgery,154.947385582662,78.1142573946258,4.95003947671177,Advanced stage
+P0373,43,Female,Yes,No,Occasionally,Balanced,No,Radiotherapy,139.921829759192,27.101330452681,4.72887503097375,Advanced stage
+P0374,33,Female,0,Occasionally,No,High fat,Yes,No,140.859937056586,19.9080871935528,4.21103233904142,Early stage
+P0375,68,Female,Unclear,No,Occasionally,Unclear,Yes,Surgery,158.85363554244,19.9044537740894,13.2707962875302,Early stage
+P0376,74,Male,Yes,No,Occasionally,Balanced,Yes,Chemotherapy,140.980133010318,20.0701896926957,2.83857714040576,Early stage
+P0377,46,Male,Unclear,Occasionally,Yes,Balanced,No,Unclear,135.050397606299,34.460487901365,2.51816133989323,Advanced stage
+P0378,86.4,Female,0,Occasionally,Occasionally,Omnivorous,No,Radiotherapy,163.725057969216,24.2916127133893,3.49595065110686,Early stage
+P0379,64,Female,0,Occasionally,No,Vegetarian diet,No,Unclear,151.07579739027,24.5802498831464,3.29577845297009,Early stage
+P0380,79.6,Male,Yes,Yes,Occasionally,Balanced,No,Radiotherapy,212.639754600394,28.181700724191,2.95612634080727,Advanced stage
+P0381,86,Female,No,Yes,No,Unclear,Yes,Radiotherapy,67.2160567062446,23.4327349541591,4.33566493694806,Early stage
+P0382,33,Female,Unclear,Unclear,Occasionally,Balanced,Yes,Radiotherapy,198.202739817286,20.4457471250758,4.64636625028461,Early stage
+P0383,65,Female,1,Unclear,Yes,Balanced,Yes,Unclear,203.612981737417,20.8219009054901,3.60608826355022,Early stage
+P0384,56,Female,Unclear,No,No,Omnivorous,Yes,Chemotherapy,87.4313418657148,21.5703924435156,,Advanced stage
+P0385,50,Female,0,No,No,Balanced,No,Radiotherapy,148.005934207188,21.776666580941,2.12997306303979,Advanced stage
+P0386,40,Female,0,Unclear,No,Vegetarian diet,No,Unclear,146.999569690147,26.3657772618219,3.26760864886434,Advanced stage
+P0387,27,Female,Yes,No,Occasionally,Omnivorous,Unclear,No,110.737090684876,44.803240051847,2.63981321527663,Early stage
+P0388,86,Female,No,Occasionally,Yes,High fat,Unclear,No,132.776415934319,26.3958404632935,1.26015605951233,Early stage
+P0389,51,Male,1,Yes,Yes,High fat,Unclear,Radiotherapy,121.129845408696,21.5157005193485,3.40078317698876,Advanced stage
+P0390,69,Male,Unclear,Unclear,Yes,Omnivorous,No,Surgery,221.329465519827,22.4718111418965,3.35390298994006,Early stage
+P0391,,Female,No,Yes,Yes,Vegetarian diet,Yes,Unclear,192.748743760161,10.0107958928074,5.31613969189056,Advanced stage
+P0392,36,Female,1,Unclear,Occasionally,Omnivorous,Yes,Chemotherapy,204.504428324796,27.4979660482149,4.25697402146573,Early stage
+P0393,75,Female,0,Yes,No,Omnivorous,Yes,Unclear,185.258522241513,24.078930855388,2.27097581080495,Advanced stage
+P0394,18,Female,0,Unclear,Unclear,Omnivorous,No,No,120.483188007397,27.9880606591579,5.72491107960103,Advanced stage
+P0395,86,Male,Yes,Yes,Yes,Omnivorous,Unclear,No,141.641790680208,4.62246773083787,4.96524043463042,Advanced stage
+P0396,21,Female,Yes,Occasionally,Unclear,Balanced,Yes,No,177.128109642977,34.5302482286844,4.19851724416234,Advanced stage
+P0397,33,Male,Unclear,Unclear,Occasionally,Unclear,Unclear,Surgery,117.225526688782,21.162462231069,3.2282190813802,Advanced stage
+P0398,41,Female,No,Unclear,Occasionally,High fat,Unclear,Unclear,184.954945056034,28.6490969004251,2.34867291593182,Early stage
+P0399,19,Female,No,Unclear,Unclear,Vegetarian diet,No,Surgery,151.588611064465,15.7605644372468,3.05335186871474,Early stage
+P0400,49,Female,1,Occasionally,No,Balanced,No,No,146.881271735764,25.6766434303754,4.80649834364502,Advanced stage
+P0401,41,Male,Unclear,Yes,Unclear,High fat,Yes,Surgery,184.883598887122,15.6795066209581,5.76150356712153,Early stage
+P0402,29,Female,Yes,Unclear,Occasionally,Unclear,No,Unclear,175.549215902011,18.2573862358252,5.35189223392663,Early stage
+P0403,67,Female,Unclear,Yes,Unclear,Omnivorous,No,Chemotherapy,147.366184196332,33.4841881232007,2.91338069385647,Advanced stage
+P0404,52,Female,0,Occasionally,Yes,Unclear,No,Unclear,200.576543117749,20.8559055954199,2.15645908005319,Early stage
+P0405,50,Female,Yes,No,Yes,High fat,Yes,Chemotherapy,122.162783534004,23.3045972390783,3.66906349629344,Early stage
+P0406,50,Female,No,Unclear,No,High fat,Unclear,No,181.557746243049,27.2204063841325,1.37787276132458,Early stage
+P0407,78,Female,Yes,Occasionally,Unclear,Balanced,Unclear,No,180.758544028893,24.9740913278356,3.88780125702174,Early stage
+P0408,68,Male,0,Yes,Unclear,Balanced,Yes,Chemotherapy,348.713292377839,22.9025134308615,3.3228768964416,Advanced stage
+P0409,60,Female,Yes,Unclear,Unclear,Vegetarian diet,Unclear,Surgery,171.414655778474,24.1897660147973,2.94075619775811,Advanced stage
+P0410,29,Male,No,Yes,Unclear,Omnivorous,Unclear,Surgery,116.211024826514,36.4204935114296,1.58635631927985,Early stage
+P0411,84,Female,0,No,No,Unclear,Yes,Unclear,192.340945672242,21.6542872177985,4.11632012788366,Advanced stage
+P0412,82,Female,1,Unclear,Occasionally,Omnivorous,Unclear,Surgery,153.528425224495,23.2065942802898,2.86075899240571,Early stage
+P0413,50,Male,Unclear,Unclear,No,Unclear,No,Unclear,141.704694281834,28.3039263760457,4.49163387870985,Early stage
+P0414,57,Female,1,Yes,Occasionally,Omnivorous,Yes,No,196.715322904291,28.6331555977479,0.0532853440620209,Early stage
+P0415,60,Male,0,Unclear,Occasionally,High fat,Yes,Unclear,135.347970831003,29.1221818333623,3.46698211393924,Early stage
+P0416,61,Male,0,Occasionally,Occasionally,High fat,No,Unclear,110.703854627275,25.8323813321751,5.62670191600369,Early stage
+P0417,46,Female,0,Occasionally,Unclear,Omnivorous,No,Unclear,105.517978926663,15.1419705236171,5.49351105745744,Advanced stage
+P0418,30,Male,No,No,No,Vegetarian diet,No,Chemotherapy,181.210348297097,31.8005891938066,2.95148449209647,Advanced stage
+P0419,29,Male,0,Occasionally,Occasionally,High fat,No,Surgery,115.18497266263,15.1219276418879,2.77734552756586,Early stage
