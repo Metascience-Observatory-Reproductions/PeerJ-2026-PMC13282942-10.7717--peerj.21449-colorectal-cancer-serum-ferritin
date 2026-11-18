@@ -10,6 +10,10 @@
 ## Paper
 Chuanpei Cao, Fan Tang, Zhihua Zhu, Feng Wang, Jinfeng Li. "Serum ferritin as a potential biomarker for distinguishing advanced-stage colorectal cancer: a retrospective cohort study". *PeerJ* 14 (2026), article 21449. DOI: [10.7717/peerj.21449](https://doi.org/10.7717/peerj.21449). Europe PMC: [PMC13282942](https://europepmc.org/article/PMC/PMC13282942).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 Supplemental Information 1, `peerj-14-21449-s001.xlsx`, is described as "Anonymized raw data", and the Data Availability statement says "The raw data is available in the Supplementary File". Sheet1 has 419 rows and 13 columns (`Patient No.`, `Age`, `Sex`, `Family history`, `Smoking`, `Drinking`, `Dietary habits`, `Symptoms`, `History of treatment`, `Serum ferritin`, `CA19-9`, `CEA`, `Stage`). `PeerJ-2026-PMC13282942-10.7717--peerj.21449-colorectal-cancer-serum-ferritin.csv` is a straight transcription of it at stored precision (the header `Drinking ` lost its trailing space).
 
@@ -159,7 +163,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (funding statement). "The authors received no funding for this work."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
